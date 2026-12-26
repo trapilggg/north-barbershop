@@ -1,6 +1,5 @@
-const photo = (id: string, w = 900) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
 
-export const heroImage = photo('1585747860715-2ba37e788b70', 1800);
+export const heroImage = '/images/hero.jpg';
 
 export const nav = [
   { to: '/services', label: 'Услуги' },
@@ -18,18 +17,18 @@ export const services = [
 ];
 
 export const masters = [
-  { id: 'artem', name: 'Артём Волков', role: 'Старший барбер', about: 'Классика и работа ножницами.', image: photo('1500648767791-00dcc994a43e') },
-  { id: 'maxim', name: 'Максим Орлов', role: 'Барбер', about: 'Фейды и чёткие контуры.', image: photo('1507003211169-0a1dd7228f2d') },
-  { id: 'daniil', name: 'Даниил Серов', role: 'Барбер', about: 'Борода и бритьё.', image: photo('1560250097-0b93528c311a') },
+  { id: 'artem', name: 'Артём Волков', role: 'Старший барбер', about: 'Классика и работа ножницами.', image: '/images/master-artem.jpg' },
+  { id: 'maxim', name: 'Максим Орлов', role: 'Барбер', about: 'Фейды и чёткие контуры.', image: '/images/master-maxim.jpg' },
+  { id: 'daniil', name: 'Даниил Серов', role: 'Барбер', about: 'Борода и бритьё.', image: '/images/master-daniil.jpg' },
 ];
 
 export const works = [
-  { title: 'Работа ножницами', image: photo('1599351431202-1e0f0137899a') },
-  { title: 'Фейд', image: photo('1622286342621-4bd786c2447c') },
-  { title: 'Контур', image: photo('1621605815971-fbc98d665033') },
-  { title: 'Борода', image: photo('1503951914875-452162b0f3f1') },
-  { title: 'Укладка', image: photo('1605497788044-5a32c7078486') },
-  { title: 'Интерьер', image: photo('1517832606299-7ae9b720a186') },
+  { title: 'Работа ножницами', image: '/images/work-scissors.jpg' },
+  { title: 'Фейд', image: '/images/work-fade.jpg' },
+  { title: 'Контур', image: '/images/work-contour.jpg' },
+  { title: 'Борода', image: '/images/work-beard.jpg' },
+  { title: 'Укладка', image: '/images/work-styling.jpg' },
+  { title: 'Интерьер', image: '/images/work-interior.jpg' },
 ];
 
 export const contacts = {
